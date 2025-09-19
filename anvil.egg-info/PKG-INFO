@@ -1,0 +1,36 @@
+Metadata-Version: 2.4
+Name: anvil
+Version: 0.1.0
+Summary: Adaptive Neuro-Symbolic World Model combining WorldCloner and COSMOS
+Author: ANVIL Research Team
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Science/Research
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Requires-Python: >=3.8
+Requires-Dist: torch>=2.0.0
+Requires-Dist: torchvision>=0.15.0
+Requires-Dist: numpy>=1.21.0
+Requires-Dist: gym>=0.21.0
+Requires-Dist: minigrid>=2.0.0
+Requires-Dist: stable-baselines3>=1.8.0
+Requires-Dist: transformers>=4.20.0
+Requires-Dist: opencv-python>=4.6.0
+Requires-Dist: matplotlib>=3.5.0
+Requires-Dist: seaborn>=0.11.0
+Requires-Dist: wandb>=0.13.0
+Requires-Dist: tensorboard>=2.10.0
+Requires-Dist: scipy>=1.9.0
+Requires-Dist: scikit-learn>=1.1.0
+Requires-Dist: tqdm>=4.64.0
+Requires-Dist: hydra-core>=1.2.0
+Requires-Dist: omegaconf>=2.2.0
+Requires-Dist: pillow>=9.0.0
+Requires-Dist: imageio>=2.19.0
+Dynamic: author
+Dynamic: classifier
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

@@ -1,0 +1,58 @@
+# ANVIL Configuration
+project_name: "anvil"
+experiment_name: "default"
+seed: 42
+
+# Environment Configuration
+env:
+  name: "MiniGrid-Empty-8x8-v0"
+  max_steps: 1000
+  render_mode: null
+  
+# WorldCloner Configuration
+worldcloner:
+  novelty_threshold: 2  # n consecutive failures for novelty detection
+  max_rules: 1000
+  aabi_expansion_factor: 1.1
+  imagination_mixing_ratio: 0.5
+  adaptation_steps: 100
+
+# COSMOS Configuration  
+cosmos:
+  num_slots: 8
+  slot_dim: 64
+  num_iterations: 3
+  hidden_dim: 256
+  num_attributes: 10
+  num_rules: 50
+  attention_dim: 128
+
+# ANVIL Hybrid Configuration
+anvil:
+  hybrid_rule_format: true
+  multi_level_grounding: true
+  imagine_adapt_cycles: 5
+  rule_confidence_threshold: 0.8
+
+# Training Configuration
+training:
+  total_timesteps: 1000000
+  learning_rate: 3e-4
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  
+# Evaluation Configuration
+evaluation:
+  eval_freq: 10000
+  n_eval_episodes: 10
+  adaptation_threshold: 0.95
+  
+# Logging Configuration
+logging:
+  use_wandb: false
+  log_freq: 1000
+  save_freq: 10000
+  log_dir: "logs"
